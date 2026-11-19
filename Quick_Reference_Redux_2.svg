@@ -92,8 +92,8 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:zoom="1.4975992"
-     inkscape:cx="325.85487"
-     inkscape:cy="865.05121"
+     inkscape:cx="326.18874"
+     inkscape:cy="704.79471"
      inkscape:window-width="2510"
      inkscape:window-height="1371"
      inkscape:window-x="0"
@@ -469,7 +469,7 @@
            x="224.85065"
            y="985.40753"
            style="fill:#000000;fill-opacity:1"
-           id="tspan38">If the attacker goes Out of Action, the defender has 2 actions left if not activated before the fight.</tspan></text>
+           id="tspan38">If the defender wins the fight, he has 2 actions left if not activated before the fight.</tspan></text>
       <text
          xml:space="preserve"
          style="font-size:12px;font-family:FreeSans;-inkscape-font-specification:FreeSans;writing-mode:lr-tb;direction:ltr;fill:#eee6df;fill-opacity:1;stroke-width:0.8"
