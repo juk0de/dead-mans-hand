@@ -91,9 +91,9 @@
      inkscape:pageopacity="0.0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
-     inkscape:zoom="1.4975992"
-     inkscape:cx="326.18874"
-     inkscape:cy="704.79471"
+     inkscape:zoom="1.0589626"
+     inkscape:cx="326.26272"
+     inkscape:cy="553.84395"
      inkscape:window-width="2510"
      inkscape:window-height="1371"
      inkscape:window-x="0"
@@ -142,7 +142,7 @@
     <g
        id="g10"
        inkscape:label="Big Nerve Test"
-       transform="translate(0,243.93909)">
+       transform="translate(0,237.93909)">
       <g
          id="g43"
          inkscape:label="Table"
@@ -164,7 +164,7 @@
            transform="matrix(1.3333333,0,0,-1.3333333,48,139.2496)" />
         <path
            id="path18"
-           d="M 0,-48.577752 0,13.552"
+           d="M 0,-48.577752 V 13.552"
            style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
            transform="matrix(1.3333333,0,0,-1.3333333,48.666667,157.986)"
            sodipodi:nodetypes="cc" />
@@ -255,7 +255,7 @@
     <g
        id="g11"
        inkscape:label="Hand to Hand Fighting"
-       transform="translate(0,-214.37833)">
+       transform="translate(0,-220.37833)">
       <g
          id="g62"
          inkscape:label="Table"
@@ -605,7 +605,7 @@
     <g
        id="g3"
        inkscape:label="Falling"
-       transform="translate(0,-137.72857)">
+       transform="translate(0,-143.72857)">
       <g
          id="g42"
          inkscape:label="Table"
@@ -900,7 +900,7 @@
        id="g2"
        inkscape:label="Shooting from higher Ground"
        style="display:inline"
-       transform="translate(0,-121.909)">
+       transform="translate(0,-127.909)">
       <text
          xml:space="preserve"
          style="font-size:20px;font-family:FreeSans;-inkscape-font-specification:FreeSans;writing-mode:lr-tb;direction:ltr;fill:#ad8d6e;fill-opacity:0.774773"
@@ -1010,7 +1010,7 @@
     <g
        id="g388"
        inkscape:label="Interruptions"
-       transform="translate(0,-80.812014)">
+       transform="translate(0,-86.812014)">
       <g
          id="g8"
          inkscape:label="Table"
@@ -1182,23 +1182,23 @@
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;font-family:FreeSans;-inkscape-font-specification:FreeSans;writing-mode:lr-tb;direction:ltr;opacity:1;fill:#000000;fill-opacity:0.999934;stroke-width:0.8"
        x="54.674465"
-       y="1007.4582"
+       y="1001.4582"
        id="text19"><tspan
          sodipodi:role="line"
          x="54.674465"
-         y="1007.4582"
+         y="1001.4582"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:FreeSans;-inkscape-font-specification:FreeSans;fill:#000000;fill-opacity:1"
          id="tspan30">Roll D10 against Nerve value.</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;font-family:FreeSans;-inkscape-font-specification:FreeSans;writing-mode:lr-tb;direction:ltr;opacity:1;fill:#000000;fill-opacity:1;stroke-width:0.8"
        x="245.0589"
-       y="1007.4942"
+       y="1001.4942"
        id="text34"><tspan
          sodipodi:role="line"
          id="tspan34"
          x="245.0589"
-         y="1007.4942"><tspan
+         y="1001.4942"><tspan
    style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-family:FreeSans;-inkscape-font-specification:'FreeSans Semi-Bold'"
    id="tspan36">Modifiers</tspan>: -1 per Under Fire marker; +1 if friendly character within 15cm (max of +1).</tspan></text>
   </g>
